@@ -1,0 +1,6 @@
+categoria_real,business,entertainment,politics,sport,tech
+business,97,1,0,0,3
+entertainment,1,72,0,0,1
+politics,3,1,77,0,0
+sport,0,0,0,101,0
+tech,4,0,2,0,63

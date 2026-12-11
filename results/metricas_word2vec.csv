@@ -1,0 +1,2 @@
+modelo,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,tempo_word2vec_segundos,tempo_vetorizacao_segundos,tempo_regressao_segundos,tempo_avaliacao_segundos
+Word2Vec + Regressao Logistica,0.9624413145539906,0.9623529097097961,0.9594059549576841,0.9607382268047603,0.9624541677056437,18.482924938201904,1.2838973999023438,0.05301308631896973,0.0
